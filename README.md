@@ -51,3 +51,4 @@ noor/
 └── noor.db          # создаётся при первом запуске
 ```
 # mahmood
+# mahmood
